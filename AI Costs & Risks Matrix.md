@@ -1,4 +1,4 @@
-### **I. The Core Paradox: Costs vs. Value**
+## **I. The Core Paradox: Costs vs. Value**
 
 - **The Jevons Paradox in AI**
 
@@ -10,7 +10,7 @@
 
 - **The "Utility Trap"**
 
-### **II. The Hidden Cost Structure (TCO)**
+## **II. The Hidden Cost Structure (TCO)**
 
 - **Implementation Costs**
 
@@ -20,7 +20,7 @@
 
 - **Infrastructure**
 
-### **III. The Risk Matrix: Silent Failures & Technical Debt**
+## **III. The Risk Matrix: Silent Failures & Technical Debt**
 
 - **The Nature of AI Failure**
 
@@ -38,7 +38,7 @@
 
 - **Data Drift**
 
-### **IV. Financial & Legal Impact**
+## **IV. Financial & Legal Impact**
 
 - **Compliance Failures**
 
