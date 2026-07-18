@@ -1,55 +1,51 @@
 ### **I. The Core Paradox: Costs vs. Value**
 
-- **The Jevons Paradox in AI:**
+- **The Jevons Paradox in AI**
 
-- **End-User vs. Provider Economics:**
+- **End-User vs. Provider Economics**
 
-  - **End-Users:**
+  - **End-Users**
 
-  - **Providers:**
+  - **Providers**
 
-- **The "Utility Trap":**
+- **The "Utility Trap"**
 
 ### **II. The Hidden Cost Structure (TCO)**
 
-- **Implementation Costs:**
+- **Implementation Costs**
 
-- **Maintenance & OpEx:**
+- **Maintenance & OpEx**
 
-- **Talent & Labor:**
+- **Talent & Labor**
 
-- **Infrastructure:**
+- **Infrastructure**
 
 ### **III. The Risk Matrix: Silent Failures & Technical Debt**
 
-- **The Nature of AI Failure:**
+- **The Nature of AI Failure**
 
-  - **Silent Degradation:**
+  - **Silent Degradation**
 
-  - **The Confidence Trap:**
+  - **The Confidence Trap**
 
-- **Technical Debt Vectors:**
+- **Technical Debt Vectors**
 
-  - **Comprehension Debt:**
+  - **Comprehension Debt**
 
-  - **Prompt Fragility:**
+  - **Prompt Fragility**
 
-  - **Agent Cascades:**
+  - **Agent Cascades**
 
-- **Data Drift:**
+- **Data Drift**
 
-### **IV. Financial & Legal Impact (The "EY 57-55-53" Rule)**
+### **IV. Financial & Legal Impact**
 
-- **Compliance Failures (57%):**
+- **Compliance Failures**
 
-- **Sustainability Setbacks (55%):**
+- **Sustainability Setbacks**
 
-- **Bias in Outputs (53%):**
+- **Bias in Outputs**
 
-- **Legal Precedents:**
+- **Legal Precedents**
 
-- **Hallucination Costs:**
-
-- **Gartner/IDC/WEF (2026):** Forecasts on talent gaps, token consumption, and defect rates.
-
-- **MIT/I-CALM/CHOKE Studies:** Research on hallucination confidence and silent failure.
+- **Hallucination Costs**
